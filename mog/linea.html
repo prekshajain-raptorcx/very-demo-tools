@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOG – Dettaglio linea</title><link rel="stylesheet" href="../style.css"></head><body>
+<header>MOG (demo)</header>
+<main><div class="card"><h1>MOG – Dettaglio linea</h1>
+<label>Numero</label><div class="big" id="msisdn">–</div>
+<label>ID cliente</label><div class="big" id="cliente">–</div>
+<label>Caso Sprinklr</label><div class="big" id="caso">–</div></div>
+<div class="card"><table>
+<tr><td class="k">Offerta</td><td>Very 6,99 € – 150 GB</td></tr>
+<tr><td class="k">Stato linea</td><td class="ok">Attiva</td></tr></table></div>
+<p class="demo">Sito dimostrativo – dati fittizi.</p></main>
+<script>
+var q=new URLSearchParams(location.search);
+["msisdn","cliente","caso"].forEach(function(k){var v=q.get(k);if(v)document.getElementById(k).textContent=v;});
+</script></body></html>
